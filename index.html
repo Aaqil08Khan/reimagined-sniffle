@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProfilePeek</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>ProfilePeek</h1>
+    <p>Enter a GitHub username to fetch profile data.</p>
+    <div class="search-container">
+      <form id="form" onsubmit="return formSubmit()">
+      <img src="search.svg" alt="Search Icon" class="search-icon" />
+      <!-- <label for="username-input" class="visually-hidden">GitHub Username</label> -->
+      <input
+        type="text"
+        id="search"
+        autofocus
+        placeholder="Search a Github user here"
+      />
+      <button id="search-button">Search</button>
+    </form>
+    </div>
+    <main id="main">
+      <!-- <div class="card">
+      <div class="profile-background">
+        <img
+          src="https://avatars.githubusercontent.com/u/583231?v=4"
+          alt="User Avatar"
+          class="avatar"
+          id="avatar"
+        />
+      </div>
+      <div class="user-info">
+        <h2 id="name">Octocat</h2>
+        <p class="about" id="about">UI/UX Designer</p>
+        <p class="bio" id="bio">A mysterious cat living on GitHub.</p>
+        <div class="stats">
+          <div class="stat">
+            <span id="repos">0</span>
+            <p>Repositories</p>
+          </div>
+          <div class="stat">
+            <span id="followers">0</span>
+            <p>Followers</p>
+          </div>
+        </div>
+        <a
+          href="https://github.com/octocat"
+          id="profile-link"
+          target="_blank"
+          class="github-btn"
+          >View GitHub</a
+        >
+      </div>
+    </div> -->
+    </main>
+    <script src="main.js"></script>
+  </body>
+</html>
