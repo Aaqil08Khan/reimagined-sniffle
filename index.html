@@ -9,21 +9,22 @@
   <body>
     <h1>ProfilePeek</h1>
     <p>Enter a GitHub username to fetch profile data.</p>
-    <div class="search-container">
-      <form id="form" onsubmit="return formSubmit()">
-      <img src="search.svg" alt="Search Icon" class="search-icon" />
-      <!-- <label for="username-input" class="visually-hidden">GitHub Username</label> -->
-      <input
-        type="text"
-        id="search"
-        autofocus
-        placeholder="Search a Github user here"
-      />
-      <button id="search-button">Search</button>
-    </form>
-    </div>
-    <main id="main">
-      <!-- <div class="card">
+    <div class="container">
+      <div class="search-container">
+        <form id="form" onsubmit="return formSubmit()">
+          <img src="search.svg" alt="Search Icon" class="search-icon" />
+          <!-- <label for="username-input" class="visually-hidden">GitHub Username</label> -->
+          <input
+            type="text"
+            id="search"
+            autofocus
+            placeholder="Search a Github user here"
+          />
+          <button id="search-button">Search</button>
+        </form>
+      </div>
+      <main id="main">
+        <!-- <div class="card">
       <div class="profile-background">
         <img
           src="https://avatars.githubusercontent.com/u/583231?v=4"
@@ -55,7 +56,8 @@
         >
       </div>
     </div> -->
-    </main>
+      </main>
+    </div>
     <script src="main.js"></script>
   </body>
 </html>
